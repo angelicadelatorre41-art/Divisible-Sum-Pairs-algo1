@@ -1,1 +1,1 @@
-# Divisible-Sum-Pairs-algo1
+# Divisible-Sum-Pairs-algo1 This program finds the number of pairs in an array whose sum is evenly divisible by k. It checks every pair of elements, counts those meeting the condition, and prints the total count.
